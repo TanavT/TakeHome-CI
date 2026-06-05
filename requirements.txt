@@ -1,0 +1,14 @@
+streamlit
+pypdf
+sentence-transformers
+faiss-cpu
+langchain
+langchain-google-genai 
+google-generativeai
+pdfplumber
+requests
+python-dotenv
+pandas
+plotly
+numpy
+torchvision

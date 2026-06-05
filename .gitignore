@@ -1,0 +1,10 @@
+/.env
+/10-k_10-q
+/__pycache__
+/annual_metrics.csv
+/chunks.pkl
+/extracted_metrics.csv
+/filings.faiss
+/pdf_context_pages.csv
+/quarterly_metrics.csv
+/streamlit_test.py
